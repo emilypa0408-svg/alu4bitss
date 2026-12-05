@@ -1,6 +1,6 @@
 `default_nettype none
 
-module tt_um_ALU4b (
+module tt_um_ALU4bbb (
     input  wire [7:0] ui_in,    // Dedicated inputs (a and b)
     output wire [7:0] uo_out,   // Dedicated outputs (result)
     input  wire [7:0] uio_in,   // IOs: Input path (opcode)
